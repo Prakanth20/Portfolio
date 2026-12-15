@@ -414,13 +414,15 @@ export const projects: Project[] = [
 
 export type Certificate = {
   name: string;
-  issuer:  "SAP" | "Google Coursera" | "TryHackMe" | "OPSWAT" | "Cisco Network Academy" | "Udemy" | "ISC2" | "TheXSSRat" | "Red Team Leaders" | "Hack & Fix" | "CappricioSec University" | "VibeSecurity" | "Forage" | "Google Cloud" | string;
+  issuer:  "SAP" | "CyberWarFare Labs" | "Google Coursera" | "TryHackMe" | "OPSWAT" | "Cisco Network Academy" | "Udemy" | "ISC2" | "TheXSSRat" | "Red Team Leaders" | "Hack & Fix" | "CappricioSec University" | "VibeSecurity" | "Forage" | "Google Cloud" | string;
   year: string;
   image?: string; // path in /public/certificates
 };
 
 export const certificates: Certificate[] = [
   { name: "SAP Certified - SAP Business Al Platform Administrator", issuer: "SAP", year: "2026", image: `${BASE}SAP.png`},
+  { name: "Certified Blue Team Fundamentals Certificate", issuer: "CyberWarFare Labs", year: "2026", image: `${BASE}BTF.jpeg`},
+  { name: "Certified Cyber Security Analyst (C3SA) Certificate", issuer: "CyberWarFare Labs", year: "2026", image: `${BASE}C3SA.jpeg`},
   { name: "Google CyberSecurity Professional Certificate", issuer: "Google coursera", year: "2025", image: `${BASE}Google .jpeg` },
   { name: "Certified Ethical Hacker (v12)", issuer: "Google coursera", year: "2025", image: `${BASE}CEH(V12).jpeg` },
   { name: "Pre Security", issuer: "TryHackMe", year: "2025", image: `${BASE}Pre Security.jpeg` },
