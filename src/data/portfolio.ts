@@ -452,6 +452,7 @@ export const certificates: Certificate[] = [
   { name: "Domain 3: Access Control Concopts", issuer: "ISC2", year: "2025", image: `${BASE}Domain 3.png` },
   { name: "Domain 4: Network Security", issuer: "ISC2", year: "2025", image: `${BASE}Domain 4.png` },
   { name: "Domain 5: Security Oporations", issuer: "ISC2", year: "2025", image: `${BASE}Domain 5.png` },
+  { name: "SAP AI Engineering Bootcamp: Joule, Al Core & Apps", issuer: "Udemy", year: "2026", image: `${BASE}SAP AI.png` },
   { name: "Mastering Network Security : Defending Against Cyber Threat", issuer: "Udemy", year: "2025", image: `${BASE}Master NS.jpeg` },
   { name: "Computer Forensics and Digital Forensics Masterclass PRO+", issuer: "Udemy", year: "2025", image: `${BASE}Forensic.jpeg` },
   { name: "Ethical Hacking: Full 60 Hour Red Team & Penetration Testing", issuer: "Udemy", year: "2025", image: `${BASE}EH60.jpeg` },
